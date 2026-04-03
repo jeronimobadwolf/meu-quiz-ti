@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz com Explicação</title>
+    <link rel="stylesheet" href="./jogo.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        
+        <!-- Tela de Jogo -->
+        <div id="tela-jogo">
+            <h2 id="pergunta">Carregando...</h2>
+            
+            <div id="opcoes">
+                <!-- Botões gerados pelo JS -->
+            </div>
+
+            <!-- Caixa de Explicação (começa escondida) -->
+            <div id="caixa-feedback" class="escondido">
+                <hr>
+                <p id="msg-resultado"></p>
+                <p id="texto-explicacao"></p>
+                <button onclick="proximaPergunta()" class="btn-proxima">Próxima Pergunta ➔</button>
+            </div>
+        </div>
+
+        <!-- Tela Final -->
+        <div id="tela-final" class="escondido">
+            <h2>Fim do Quiz!</h2>
+            <p id="placar-final"></p>
+            <button onclick="reiniciar()" class="btn-reiniciar">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <script src="jogo.js"></script>
+</body>
+</html>
